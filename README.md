@@ -1,6 +1,6 @@
 ## Hi there I'm Xabi👌
-
-Game & Systems Programmer based in Madrid, Spain. B.S. in Interactive Product Design (Game Development Specialization) at U-tad.
+---
+Pseoudo-introverted Game Developer, Programmer & Graphics enthusiast based in Madrid, Spain. Always eager to imagine, create, think, develop new things or ways to push the limits.
 
 I focus on **gameplay architecture**, **data-oriented design**, **low-level C++ engine systems**, and **real-time shaders**.
 
