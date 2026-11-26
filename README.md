@@ -1,5 +1,4 @@
 ## Hi there I'm Xabi👌
----
 Pseoudo-introverted Game Developer, Programmer & Graphics enthusiast based in Madrid, Spain. Always eager to imagine, create, think, develop new things or ways to push the limits.
 
 I focus on **gameplay architecture**, **data-oriented design**, **low-level C++ engine systems**, and **real-time shaders**.
