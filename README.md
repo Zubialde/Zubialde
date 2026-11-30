@@ -1,43 +1,15 @@
-## Hi there I'm Xabi👌
-Pseoudo-introverted Game Developer, Programmer & Graphics enthusiast based in Madrid, Spain. Always eager to imagine, create, think, develop new things or ways to push the limits.
+# 💫 About Me:
+Pseoudo-introverted Game Developer, Programmer & Graphics enthusiast based in Madrid, Spain. Always eager to imagine, create, think, develop new things or ways to push the limits.<br><br>I focus on **gameplay architecture**, **data-oriented design**, **low-level C++ engine systems**, and **real-time shaders**.<br>
 
-I focus on **gameplay architecture**, **data-oriented design**, **low-level C++ engine systems**, and **real-time shaders**.
 
----
+# 💻 Tech Stack:
+![C#](https://img.shields.io/badge/c%23-%23239120.svg?style=flat&logo=csharp&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=flat&logo=c%2B%2B&logoColor=white) ![Lua](https://img.shields.io/badge/lua-%232C2D72.svg?style=flat&logo=lua&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=flat&logo=javascript&logoColor=%23F7DF1E) ![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=flat&logo=Cloudflare&logoColor=white) ![OpenGL](https://img.shields.io/badge/OpenGL-%23FFFFFF.svg?style=flat&logo=opengl) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=flat&logo=node.js&logoColor=white) ![React Native](https://img.shields.io/badge/react_native-%2320232a.svg?style=flat&logo=react&logoColor=%2361DAFB) ![Adobe Photoshop](https://img.shields.io/badge/adobe%20photoshop-%2331A8FF.svg?style=flat&logo=adobe%20photoshop&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/github%20actions-%232671E5.svg?style=flat&logo=githubactions&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=flat&logo=github&logoColor=white) ![Gitea](https://img.shields.io/badge/Gitea-34495E?style=flat&logo=gitea&logoColor=5D9425) ![Unity](https://img.shields.io/badge/unity-%23000000.svg?style=flat&logo=unity&logoColor=white) ![Unreal Engine](https://img.shields.io/badge/unrealengine-%23313131.svg?style=flat&logo=unrealengine&logoColor=white)
+# 📊 GitHub Stats:
+![](https://github-readme-stats.shion.dev/api?username=Zubialde&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
+![](https://streak-stats.demolab.com/?user=Zubialde&theme=dark&hide_border=false)<br/>
+![](https://github-readme-stats.shion.dev/api/top-langs/?username=Zubialde&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
 
-## Featured Projects
+### 🔝 Top Contributed Repo
+![](https://github-contributor-stats.vercel.app/api?username=Zubialde&limit=5&theme=dark&combine_all_yearly_contributions=true)
 
-### [WhiteBox Engine](https://github.com/Zubialde/WhiteBox-Engine)
-`C++` · `OpenGL` · `GLSL` · `CMake`
-* Custom low-level game engine prototype built from scratch as my university final project.
-* Structured around a hybrid data-oriented architecture to decouple assets from core engine components, with reproducible CMake builds.
-
-<!-- Drop GitHub-hosted MP4 link here -->
-
-### Symbiosis — Pathfinding & Movement Subsystem
-`Unity DOTS` · `C#`
-* Owned the data-oriented RTS unit movement and pathfinding pipeline using grid proxy cell vectors and bilinear interpolation.
-* Implemented local Boids avoidance with Y-axis clamping and deterministic vector update timing to eliminate unit jitter and stacking.
-
-<!-- Drop GitHub-hosted MP4 link or project/Itch link here -->
-
-### [MaceDoom](https://github.com/Zubialde/MaceDoom) ([Play on Itch.io](https://zubialde.itch.io/macedoom))
-`Unity` · `C#` · `LeanTween` · *Extrejam — 2nd Place Overall & Most Original Idea*
-* Incremental arcade FPS built in a 2-person team featuring a 25-minute progression curve balanced around 1,000,000 points across 6 upgradeable tiers.
-* Decoupled static balance data from runtime state via ScriptableObjects, a centralized stat manager, a persistent bootstrapper, and Unity's New Input System + AudioMixer.
-
-<!-- Drop GitHub-hosted MP4 link here -->
-
----
-
-## Technical Stack
-* **Languages:** C++, C#, HLSL, GLSL, JavaScript, Luau
-* **Engines & APIs:** Unity (DOTS, New Input System, AudioMixer), OpenGL, Unreal Engine 4/5
-* **Tools:** Git, CMake, Visual Studio Code, Rojo
-
----
-
-## Contact
-* **Email:** xabiprga@gmail.com
-* **LinkedIn:** [Xabier Goñi Astiz](https://linkedin.com/in/xabier-goñi-astiz-b458b8399)
-* **Itch.io:** [zubialde.itch.io](https://zubialde.itch.io)
+<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
