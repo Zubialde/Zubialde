@@ -12,6 +12,5 @@ Pseoudo-introverted Game Developer, Programmer & Graphics enthusiast based in Ma
 ![](https://github-readme-stats.shion.dev/api/top-langs/?username=Zubialde&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
 
 ### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=Zubialde&limit=5&theme=dark&combine_all_yearly_contributions=true)
 
-![](https://github.com/Zubialde/WhiteBox-Engine)
+![](https://github-contributor-stats.vercel.app/api?username=Zubialde&limit=5&theme=dark&combine_all_yearly_contributions=true)
