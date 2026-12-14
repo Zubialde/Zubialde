@@ -1,5 +1,5 @@
 # Hi there im Xabi 👌
-Pseoudo-introverted Game Developer, Programmer & Graphics enthusiast based in Madrid, Spain. Always eager to imagine, create, think, develop new things or ways to push the limits.<br><br>I focus on **gameplay architecture**, **data-oriented design**, **low-level C++ engine systems**, and **real-time shaders**.<br>
+Pseudo-introverted Game Developer, Programmer & Graphics enthusiast based in Madrid, Spain. Always eager to imagine, create, develop and build new things or ways to push the limits.<br><br>I focus on **gameplay architecture**, **data-oriented design**, **low-level C++ engine systems**, and **real-time shaders**.<br>
 
 # 💻 Tech Stack:
 **Languages**: <p style="text-align:center;">![C#](https://img.shields.io/badge/c%23-%23239120.svg?style=flat&logo=csharp&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=flat&logo=c%2B%2B&logoColor=white) ![Lua](https://img.shields.io/badge/lua-%232C2D72.svg?style=flat&logo=lua&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=flat&logo=javascript&logoColor=%23F7DF1E) ![GLSL](https://img.shields.io/badge/GLSL-white.svg) ![HLSL](https://img.shields.io/badge/HLSL-yellow.svg)  ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=flat&logo=node.js&logoColor=white)</p>
